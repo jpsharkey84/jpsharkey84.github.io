@@ -9,7 +9,7 @@
 }
 
 body {
-    text-align: center;
+    margin: 120px;
     background-color: var(--dark-bg);
 }
 
