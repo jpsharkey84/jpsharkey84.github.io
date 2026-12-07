@@ -17,12 +17,14 @@ form {
     color: var(--text-main);
     border: 2px solid var(--beacon1);
     border-radius: 5px;
+    padding: 20px;
 }
 
 form.input {
     background-color: var(--menu-bg);
 }
 
-.formBtn {
+button.formBtn {
     background-color: var(--menu-bg);
+    border: 2px solid var(--beacon1);
 }
